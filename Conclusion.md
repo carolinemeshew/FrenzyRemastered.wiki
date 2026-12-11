@@ -1,0 +1,5 @@
+# Conclusion
+
+Frenzy Remastered is a complete, playable arcade game built entirely in Verilog on an FPGA and controlled with a handmade controller. We delivered a working base game and added a progression of enemy types that we designed ourselves. The decreasing number of exits had to be removed due to time constraints and desire to make a game that gets progressively harder. Reflective walls, destructible walls, and explosive deaths were not started and Crazy Otto was built but not tested or implemented. However, the rest of the features and game have been fully tested and are able to be changed as needed. The base game, despite having a few bugs that were solved through adding some of the newer features is also completely playable. While the bugs of the base game alone may remind some players of the original Atari experience, we hope the updated game with the features is a more enjoyable, less buggy, and much less frustrating game.
+
+The project taught us how to structure a large design as small cooperating modules, how to handle timing and serial input, and how game design are mapped onto parallel hardware.

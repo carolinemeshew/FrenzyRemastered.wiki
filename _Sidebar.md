@@ -1,4 +1,4 @@
-**Frenzy Remastered**
+**Frenzy Remastered Page Navigation**
 
 - [Home](Home)
 - [Background](Background)
